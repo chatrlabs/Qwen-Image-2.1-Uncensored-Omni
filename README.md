@@ -1,6 +1,6 @@
 # ChatR Labs Uncensored Omni — Quantized (Qwen-Image-2.1)
 
-[![Try the Playground](https://img.shields.io/badge/Playground-Try_it_live-2563eb?style=for-the-badge)](https://chatrlabs.com/)
+[![Try the Playground](https://img.shields.io/badge/Playground-Try_it_live-2563eb?style=for-the-badge)](https://chatrlabs.com/playground)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Weights-ffcc4d?style=for-the-badge)](https://huggingface.co/chatrlabs)
 
 **The Omni checkpoints, quantized for ComfyUI and Diffusers. Text-to-image and image editing in one model.**
